@@ -1,0 +1,13 @@
+through 0 {'P': 1, 'all_winners': 1, 'maxima': 1, 'max_packings': 1, 'covers': 1, 'thresholds': 1, 'search_nodes': 1}
+through 1 {'P': 3, 'all_winners': 3, 'maxima': 3, 'max_packings': 3, 'covers': 4, 'thresholds': 5, 'search_nodes': 6, 'zero_budget_restorations': 1}
+through 2 {'P': 8, 'all_winners': 8, 'maxima': 8, 'max_packings': 8, 'covers': 17, 'thresholds': 27, 'search_nodes': 43, 'zero_budget_restorations': 6}
+through 3 {'P': 24, 'all_winners': 27, 'maxima': 24, 'max_packings': 26, 'covers': 95, 'thresholds': 187, 'search_nodes': 446, 'zero_budget_restorations': 28, 'different_counts': 1}
+through 4 {'P': 92, 'all_winners': 143, 'maxima': 94, 'max_packings': 127, 'covers': 752, 'thresholds': 1750, 'search_nodes': 7301, 'zero_budget_restorations': 131, 'different_counts': 16}
+through 5 {'P': 498, 'all_winners': 1118, 'maxima': 549, 'max_packings': 930, 'covers': 8850, 'thresholds': 23500, 'search_nodes': 195455, 'zero_budget_restorations': 667, 'different_counts': 174, 'positive_shifts': 60}
+U(1,5) dual (2, 10, 15)
+theta3 (deficit,maxima,packings) (1, 1, 1)
+theta4 (deficit,maxima,packings) (1, 1, 1)
+theta3+U(1,5) dual (deficit,maxima,packings) (3, 10, 15)
+Vamos (deficit,maxima,packings) (2, 2, 2)
+Fano (deficit,maxima,packings) (2, 1, 7)
+PASS {'P': 504, 'all_winners': 1187, 'maxima': 574, 'max_packings': 971, 'covers': 9705, 'thresholds': 26372, 'search_nodes': 472219, 'zero_budget_restorations': 667, 'different_counts': 177, 'positive_shifts': 201, 'strict_joint_savings': 32}

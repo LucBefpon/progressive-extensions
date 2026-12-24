@@ -1,0 +1,5 @@
+Conic after Theorem 8.3, three dependent triples and 2, 2, 0 rank-two lifts
+Height one, 15 pair packings, 25 optima, 10 maximal. Joint shift, 625 order pairs,
+budget maxima, wrong-minor control, root-only and six restored classes at zero checked
+(43) verified by erasure subsets, recursion and antichains on 154 trees, 265399 integer cases. Fractional sibling counterexample confirmed
+Illustration after Proposition 6.5 over F_11, 40510 and 41010 nonzero vectors

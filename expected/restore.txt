@@ -1,0 +1,10 @@
+incomparable PASS local labels 65 outside 35 scores [6, 11] positions [1, 4] first bad [None, None] counted 19 marked 5 forced [] d0/joint/budget 5 5 32
+nested PASS local labels 65 outside 35 scores [6, 11] positions [1, 2] first bad [None, None] counted 19 marked 3 forced [2] d0/joint/budget 3 3 32
+single-price PASS local labels 77 outside 39 scores [16] positions [1] first bad [None] counted 17 marked 2 forced [] d0/joint/budget 39 23 38
+first-bad PASS local labels 226 outside 46 scores [16] positions [0] first bad [1] counted 36 marked 0 forced [] d0/joint/budget 3 3 39
+fork PASS local labels 40 outside 21 scores [16] positions [0] first bad [None] counted 17 marked 0 forced [] d0/joint/budget 3 3 19
+few-edges PASS partial fallback 2 < 38
+full-below-h PASS t/h/delta/erasures 1 2 0 1
+strict-ambient PASS t/h/delta/erasures 1 2 0 1
+coloop PASS t/h/delta/erasures 1 1 1 0
+loop PASS t/h/delta/erasures 0 0 0 0

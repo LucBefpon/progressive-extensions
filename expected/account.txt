@@ -1,0 +1,6 @@
+antichain PASS {'trees': 154, 'demand_vectors_with_paths': 265399, 'exact_budgets': 1578517}
+table PASS {'bases': 2683, 'table_sets': 107181, 'lookups': 689681, 'strict_saturations': 10145, 'private_excess_sums': 995119}
+30 disjoint parallel pairs, basis of first copies, Y all second copies: true excess 30 radius answer 24
+Compatibility alone control case with x an extra loop: keep both labels of the first pair nonloops, kill the others, protect a basis
+Cut with first pair and one copy of each other pair has ambient connectivity 0 and local connectivity 29
+PASS

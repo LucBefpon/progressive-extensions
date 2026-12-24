@@ -1,0 +1,39 @@
+field 2 n/R/h/a 3 2 0 2 spaces 1 maxima 1 unattained 0
+field 2 n/R/h/a 3 2 1 1 spaces 3 maxima 1 unattained 1
+field 2 n/R/h/a 3 2 2 0 spaces 1 maxima 1 unattained 0
+field 2 n/R/h/a 5 3 0 3 spaces 1 maxima 1 unattained 0
+field 2 n/R/h/a 5 3 1 1 spaces 7 maxima 1 unattained 0
+field 2 n/R/h/a 5 3 2 0 spaces 1 maxima 1 unattained 0
+field 2 n/R/h/a 5 4 0 4 spaces 1 maxima 1 unattained 0
+field 2 n/R/h/a 5 4 1 2 spaces 35 maxima 10 unattained 10
+field 2 n/R/h/a 5 4 2 1 spaces 15 maxima 10 unattained 10
+field 2 n/R/h/a 5 4 3 0 spaces 1 maxima 1 unattained 0
+field 2 n/R/h/a 5 4 0 4 spaces 1 maxima 1 unattained 0
+field 2 n/R/h/a 5 4 1 0 spaces 1 maxima 1 unattained 0
+field 3 n/R/h/a 3 2 0 2 spaces 1 maxima 1 unattained 0
+field 3 n/R/h/a 3 2 1 1 spaces 4 maxima 1 unattained 0
+field 3 n/R/h/a 3 2 2 0 spaces 1 maxima 1 unattained 0
+field 3 n/R/h/a 5 3 0 3 spaces 1 maxima 1 unattained 0
+field 3 n/R/h/a 5 3 1 1 spaces 13 maxima 1 unattained 0
+field 3 n/R/h/a 5 3 2 0 spaces 1 maxima 1 unattained 0
+field 3 n/R/h/a 5 4 0 4 spaces 1 maxima 1 unattained 0
+field 3 n/R/h/a 5 4 1 2 spaces 130 maxima 10 unattained 0
+field 3 n/R/h/a 5 4 2 1 spaces 40 maxima 10 unattained 10
+field 3 n/R/h/a 5 4 3 0 spaces 1 maxima 1 unattained 0
+field 3 n/R/h/a 5 4 0 4 spaces 1 maxima 1 unattained 0
+field 3 n/R/h/a 5 4 1 0 spaces 1 maxima 1 unattained 0
+field 5 n/R/h/a 3 2 0 2 spaces 1 maxima 1 unattained 0
+field 5 n/R/h/a 3 2 1 1 spaces 6 maxima 1 unattained 0
+field 5 n/R/h/a 3 2 2 0 spaces 1 maxima 1 unattained 0
+field 5 n/R/h/a 5 3 0 3 spaces 1 maxima 1 unattained 0
+field 5 n/R/h/a 5 3 1 1 spaces 31 maxima 1 unattained 0
+field 5 n/R/h/a 5 3 2 0 spaces 1 maxima 1 unattained 0
+field 5 n/R/h/a 5 4 0 4 spaces 1 maxima 1 unattained 0
+field 5 n/R/h/a 5 4 1 2 spaces 806 maxima 10 unattained 0
+field 5 n/R/h/a 5 4 2 1 spaces 156 maxima 10 unattained 0
+field 5 n/R/h/a 5 4 3 0 spaces 1 maxima 1 unattained 0
+field 5 n/R/h/a 5 4 0 4 spaces 1 maxima 1 unattained 0
+field 5 n/R/h/a 5 4 1 0 spaces 1 maxima 1 unattained 0
+u 7 projective multiplicities [(0, 12054), (1, 3565), (2, 400), (3, 60), (4, 20), (5, 6)] nonzero union 40510
+u 8 projective multiplicities [(0, 12004), (1, 3611), (2, 436), (3, 44), (4, 10)] nonzero union 41010
+PASS

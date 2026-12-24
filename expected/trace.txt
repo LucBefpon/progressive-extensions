@@ -1,0 +1,9 @@
+through 1 {'equal_value': 3, 'bijections': 3, 'full_certificates': 3, 'equivalence_comparisons': 3, 'simultaneous_certificates': 3}
+through 2 {'equal_value': 29, 'bijections': 29, 'full_certificates': 43, 'equivalence_comparisons': 43, 'simultaneous_certificates': 29}
+through 3 {'equal_value': 203, 'bijections': 203, 'full_certificates': 787, 'equivalence_comparisons': 787, 'simultaneous_certificates': 203, 'nonzero_local_charge_without_global_gain': 18}
+through 4 {'equal_value': 1459, 'bijections': 1459, 'full_certificates': 23187, 'equivalence_comparisons': 23295, 'simultaneous_certificates': 1459, 'nonzero_local_charge_without_global_gain': 1570, 'dropped_charge_changed_test': 40, 'weaker_test_false_positive': 40, 'lower_lifts_one': 72, 'infeasible_comparisons': 20, 'insufficient_trace_loss': 20}
+through 5 {'equal_value': 12904, 'bijections': 12799, 'full_certificates': 1041677, 'equivalence_comparisons': 1048680, 'simultaneous_certificates': 12779, 'nonzero_local_charge_without_global_gain': 128980, 'dropped_charge_changed_test': 1555, 'weaker_test_false_positive': 1555, 'lower_lifts_one': 1532, 'infeasible_comparisons': 4350, 'insufficient_trace_loss': 925, 'bijection_no_transfer': 20, 'value_without_bijection': 105}
+first charge counterexample {'weaker': (4, [0, 1, 1, 2, 1, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2], 1, 1, [0, 1, 1, 1, 1, 1, 1, 1], ((14, 1, ()),), [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])}
+p.17 pair masks [5] all rank-two lifts ['singleton', 64]
+p.17 pair masks [3, 12] all rank-two lifts []
+PASS

@@ -1,0 +1,10 @@
+support/guide PASS {'bases': 2683, 'success_with_crossing': 52230, 'rank_cuts': 340273, 'guide_partitions': 96745, 'bisection': 43367, 'guide_prefixes': 7754, 'failed_cut': 46730, 'pivot_exchanges': 4, 'strict_symmetric_inclusions': 0}
+ternary exchange: strict inclusion, mask 109
+chain basis 4 circuit 4
+chain basis 6 circuit 6
+chain basis 8 circuit 8
+scales N,m,weighted sum,bound 65 10 14 1124
+scales N,m,weighted sum,bound 151 31 75 6942
+scales N,m,weighted sum,bound 345 40 156 14792
+scales N,m,weighted sum,bound 513 60 322 31280
+PASS decodes 2134 conditional rounds 180

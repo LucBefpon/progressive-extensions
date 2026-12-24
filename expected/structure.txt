@@ -1,0 +1,14 @@
+n 0 matroids 1 depth histogram {0: 1} quotients 1
+through 0 {'trees': 1, 'partial': 1, 'max_trees_at_h': 1}
+n 1 matroids 2 depth histogram {0: 1, 1: 1} quotients 3
+through 1 {'trees': 3, 'partial': 4, 'max_trees_at_h': 5, 'short': 1, 'block_tests': 2, 'defining_conjunctions': 1}
+n 2 matroids 5 depth histogram {0: 1, 1: 4} quotients 12
+through 2 {'trees': 11, 'partial': 21, 'max_trees_at_h': 27, 'short': 7, 'block_tests': 26, 'defining_conjunctions': 4, 'compatible_splits': 10, 'compatible_max_splits': 10}
+n 3 matroids 16 depth histogram {0: 1, 1: 14, 2: 1} quotients 67
+through 3 {'trees': 73, 'partial': 212, 'max_trees_at_h': 281, 'short': 73, 'block_tests': 554, 'defining_conjunctions': 12, 'compatible_splits': 157, 'compatible_max_splits': 148}
+n 4 matroids 68 depth histogram {0: 1, 1: 51, 2: 16} quotients 558
+through 4 {'trees': 841, 'partial': 4052, 'max_trees_at_h': 5912, 'short': 1422, 'block_tests': 22138, 'defining_conjunctions': 45, 'compatible_splits': 1713, 'compatible_max_splits': 1430, 'intermediate_c': 63, 'incompatible_c_gt_b': 6}
+n 5 matroids 406 depth histogram {0: 1, 1: 202, 2: 201, 3: 2} quotients 7806
+through 5 {'trees': 14123, 'partial': 129894, 'max_trees_at_h': 209926, 'short': 46802, 'block_tests': 1474298, 'defining_conjunctions': 328, 'compatible_splits': 28243, 'compatible_max_splits': 21990, 'intermediate_c': 2133, 'incompatible_c_gt_b': 636}
+n 6 matroids 3807 depth histogram {0: 1, 1: 876, 2: 2473, 3: 457} quotients 239858
+PASS {'trees': 14123, 'partial': 129894, 'max_trees_at_h': 209926, 'short': 46802, 'block_tests': 1474298, 'defining_conjunctions': 328, 'compatible_splits': 901204, 'compatible_max_splits': 374143, 'intermediate_c': 253373, 'incompatible_c_gt_b': 67566}

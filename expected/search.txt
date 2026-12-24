@@ -1,0 +1,11 @@
+through n 0 {'inputs': 1, 'solves': 2, 'failures': 0}
+through n 1 {'inputs': 3, 'solves': 14, 'failures': 2}
+through n 2 {'inputs': 8, 'solves': 54, 'failures': 12}
+through n 3 {'inputs': 24, 'solves': 294, 'failures': 62, 'completions': 12, 'accepted_guesses': 48}
+through n 4 {'inputs': 92, 'solves': 1518, 'failures': 366, 'completions': 420, 'accepted_guesses': 1980, 'flexible_seeds': 48, 'accepted_over_side': 20}
+through n 5 {'inputs': 498, 'solves': 12886, 'failures': 2810, 'completions': 15300, 'accepted_guesses': 95905, 'flexible_seeds': 3040, 'accepted_over_side': 2125}
+through n 6 {'inputs': 596, 'solves': 16022, 'failures': 3604, 'completions': 39558, 'accepted_guesses': 360827, 'flexible_seeds': 7838, 'accepted_over_side': 6025}
+Vamos height-one loss 2 maxima 2
+C8 height-one loss 3 maxima 105
+theta4 height-one loss 1 maxima 1
+PASS {'inputs': 596, 'solves': 16022, 'failures': 3604, 'completions': 41970, 'accepted_guesses': 362745, 'flexible_seeds': 7850, 'accepted_over_side': 6025}
